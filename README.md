@@ -41,7 +41,7 @@ The complete task documentation is available in `Task3.pdf`.
 
 Shalini P
 
-GitHub: [shalini1497](https://github.com/shalini1497)
+GitHub: https://github.com/shalini1497/Alifdo-tech-task-3
 
 ## GitHub Repository
 
