@@ -37,15 +37,11 @@ Screenshots of the Java programs and their execution are included in the Screens
 
 The complete task documentation is available in `Task3.pdf`.
 
-## Author
 
-Shalini P
-
-GitHub: https://github.com/shalini1497/Alifdo-tech-task-3
 
 ## GitHub Repository
 
-[Add your Task 3 repository link here]
+https://github.com/shalini1497/Alifdo-tech-task-3
 
 ## Conclusion
 
